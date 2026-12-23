@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-I am a software engineer and researcher specializing in the intersection of autonomous robotics, reinforcement learning, and language-based decision-making. I am passionate about building reliable and adaptive systems where natural language processing meets real-world physical systems.
+I am a Robotics engineer and researcher specialising in the implementation of autonomous robotics, reinforcement learning, and language-based decision-making. I am passionate about building reliable and adaptive systems where Artificial intelligence meets real-world physical systems.
 </p>
 
 <p align="center">
